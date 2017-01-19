@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://scontent.xx.fbcdn.net/v/t1.0-9/12208321_10207676930693759_3266492265148381966_n.jpg?oh=794be763e963f55d5bf1ca873441aa33&oe=590985AD)
+![](http://im.mtv.fi/image/5530056/landscape16_9/1024/576/b3e9608208c622dedc351a5a02d99756/rb/musta-kissa.jpg)
 
 
 ### Tiedot
